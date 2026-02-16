@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="LICENSE.md" />
+  </Folder>
+  <Project Path="WinFormAnimationDotNET/WinFormAnimationDotNET.csproj" />
+  <Project Path="WinFormAnimation_NET5.Samples/WinFormAnimation_NET5.Samples.csproj">
+    <BuildDependency Project="WinFormAnimationDotNET/WinFormAnimationDotNET.csproj" />
+  </Project>
+</Solution>

@@ -1,9 +1,4 @@
-﻿using System;
-using System.Drawing;
-using System.Linq;
-using System.Windows.Forms;
-
-namespace WinFormAnimation_NET5.Samples
+﻿namespace WinFormAnimation_NET5.Samples
 {
     internal partial class Demo3 : UserControl
     {

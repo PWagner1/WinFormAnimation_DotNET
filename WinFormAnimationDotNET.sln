@@ -1,9 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 16
-VisualStudioVersion = 16.0.30907.101
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11505.172 d18.3
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WinFormAnimation_NET5", "WinFormAnimation_NET5\WinFormAnimation_NET5.csproj", "{F9905C5C-6ED1-426F-AE6D-0D98F0FC7900}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WinFormAnimationDotNET", "WinFormAnimationDotNET\WinFormAnimationDotNET.csproj", "{F9905C5C-6ED1-426F-AE6D-0D98F0FC7900}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WinFormAnimation_NET5.Samples", "WinFormAnimation_NET5.Samples\WinFormAnimation_NET5.Samples.csproj", "{D3672268-5CBE-49F3-A8AD-169AE88B45E3}"
 	ProjectSection(ProjectDependencies) = postProject

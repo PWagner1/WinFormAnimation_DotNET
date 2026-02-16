@@ -1,7 +1,4 @@
-﻿using System;
-using System.Windows.Forms;
-
-namespace WinFormAnimation_NET5.Samples
+﻿namespace WinFormAnimation_NET5.Samples
 {
     internal partial class MainForm : Form
     {
